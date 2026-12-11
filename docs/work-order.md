@@ -100,8 +100,9 @@ When a work order enters a status, ManageRegister can tell the customer automati
 - Texts are sent through ManageMemberships and cost 1 cent each.
 - A text only goes to a customer who is linked to a ManageMemberships member, has a mobile number and hasn't opted out of texts.
 - Bundle (family) members and customers who aren't linked to ManageMemberships get email only.
-- If a text can't be sent, an email goes instead when the customer has a valid email address.
-- If you tick both **Email** and **Text** for a status, the customer gets both.
+- **Email is the backup for Text.** If a text can't be sent, an email goes instead when the customer has a valid email address, even if **Email** isn't ticked for that status.
+- If only **Email** is ticked, no text is tried.
+- If both **Email** and **Text** are ticked, the customer gets both.
 
 ### Each status is sent once
 
