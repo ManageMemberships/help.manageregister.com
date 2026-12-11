@@ -39,6 +39,18 @@ How many failed payments it takes before a member goes inactive is set in Manage
 
 See [Paused and Inactive Members](../paused-and-inactive-members.md#members-whose-payment-failed) for what staff see in each case.
 
+### Work Order Notifications
+
+In the **Work Order Notifications** section of the App tab, **Customer status notifications** decides how the customer is told when a work order enters each status. Each status has an **Email** box and a **Text** box:
+
+- **In Progress**, **Ready for Pickup** and **Completed** have **Email** ticked by default.
+- **Waiting on Parts**, **Picked Up** and **Cancelled** are off by default.
+- **Text** is off for every status by default.
+
+Texts are sent through ManageMemberships at 1 cent each. Click **Save** and confirm when asked. Only the owner can change this setting.
+
+See [Customer Notifications](../work-order.md#customer-notifications) for who gets a text, who gets an email, and what happens when nobody can be told.
+
 ---
 
 ## Tax & Financial Settings
