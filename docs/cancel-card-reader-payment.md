@@ -22,7 +22,7 @@ On your screen, only the **Cancel payment** button cancels. Clicking anywhere el
 
 The customer can also cancel on the reader. You'll then see **Customer cancelled**, and the items stay in the cart.
 
-If the card was already approved when you clicked **Cancel payment**, the sale is saved as normal. To give the money back, open the sale in [Selling History](./selling-history.md) and use **Issue Refund**.
+If the card was already approved when you clicked **Cancel payment**, the sale is saved as normal. To give the money back, open the sale in [Selling History](./selling-history.md) and use **Issue Refund**. If you don't see **Issue Refund**, ask the owner or a manager to do it.
 
 ---
 
@@ -48,5 +48,5 @@ Don't refresh or close the page while a payment is waiting. The reader may keep 
 | "The card is being processed. Wait a moment and try again." | The card is being approved right now. Wait. If the screen still shows **WAITING FOR CUSTOMER**, click **Cancel payment** again. |
 | "Timed out waiting for the card reader. The payment was cancelled." | Nobody tapped a card for 3 minutes, so the payment was cancelled. Take payment again when you're ready. |
 | "Could not confirm the cancel with Stripe…" | The cancel hasn't gone through yet. Wait a moment, then click **Cancel payment** again. |
-| "Card payment in progress" | A card payment is still open on this page. Finish or cancel it first. If the waiting screen is gone, check [Selling History](./selling-history.md) for the payment before you refresh the page or charge again. |
-| "The card was charged (payment …), but the sale may not have been saved…" | Check [Selling History](./selling-history.md) for that payment before charging the customer again. |
+| "Card payment in progress" | A card payment is still open on this page. If you see **WAITING FOR CUSTOMER**, wait for the card or click **Cancel payment**. If that screen is gone, don't charge again yet. Check [Selling History](./selling-history.md). If the sale is there, refresh the page. If it isn't, ask the owner to check the payment in Stripe first. |
+| "The card was charged (payment …), but the sale may not have been saved…" | Don't charge the customer again. Check [Selling History](./selling-history.md) for the sale. If it isn't there, give the payment number in the message to the owner, so they can check it in Stripe. |
