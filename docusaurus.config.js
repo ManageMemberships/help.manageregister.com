@@ -19,6 +19,10 @@ const buildCommit = (process.env.GITHUB_SHA || 'local').slice(0, 7);
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
+  // Minify HTML with SWC: html-minifier-terser has unfixed advisories (see stubs/).
+  future: {
+    faster: {swcHtmlMinimizer: true},
+  },
   title: 'ManageRegister Knowledge Base',
   tagline: '',
   favicon: 'img/favicon.ico',

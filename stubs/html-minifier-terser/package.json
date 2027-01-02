@@ -1,0 +1,7 @@
+{
+  "name": "html-minifier-terser",
+  "version": "0.0.0",
+  "private": true,
+  "main": "index.js",
+  "description": "Local pass-through. The real package has unfixed advisories; page HTML is minified by @docusaurus/faster (SWC) instead."
+}

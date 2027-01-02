@@ -22,7 +22,9 @@
     "clsx": "^2.0.0",
     "prism-react-renderer": "^2.3.0",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "@docusaurus/faster": "3.10.2",
+    "html-minifier-terser": "file:./stubs/html-minifier-terser"
   },
   "devDependencies": {
     "@docusaurus/module-type-aliases": "3.10.2",
@@ -64,6 +66,8 @@
     "dom-serializer": "3.1.2",
     "http-cache-semantics": "^4.3.0",
     "parse5": "^8.1.1",
-    "parse5-htmlparser2-tree-adapter": "^8.0.0"
+    "parse5-htmlparser2-tree-adapter": "^8.0.0",
+    "html-minifier-terser": "$html-minifier-terser",
+    "rtlcss": "^4.7.0"
   }
 }
